@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Account</title>
+</head>
+<body>
+
+    <h1>My Account</h1>
+
+    <p><strong>Username:</strong> {{ username }}</p>
+
+    <p><strong>Email:</strong> {{ email }}</p>
+
+    <p><strong>API Key:</strong> {{ apikey }}</p>
+
+    <br>
+
+    <a href="/logout">Logout</a>
+
+</body>
+</html>
